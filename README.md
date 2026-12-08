@@ -4,7 +4,9 @@
 
 Most icon sets have a truck and a box. This one also covers what a shop in the Baltics or the Nordics needs every day: **parcel lockers**, compartment sizes, pickup codes, return labels and cash on delivery.
 
-![Preview](preview.png)
+![Siunta Icons](previews/1-cover.png)
+
+![All icons](preview.png)
 
 - 24 × 24 grid, 1.5 px stroke, round caps and joins
 - `currentColor`, no fills, no masks: colour and size come from your CSS
