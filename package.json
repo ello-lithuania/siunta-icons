@@ -1,0 +1,30 @@
+{
+  "name": "siunta-icons",
+  "version": "1.0.0",
+  "description": "Open-source outline icons for online stores: parcel lockers, delivery, returns, checkout and payments.",
+  "keywords": [
+    "icons",
+    "svg",
+    "ecommerce",
+    "parcel-locker",
+    "delivery",
+    "shipping",
+    "checkout",
+    "woocommerce",
+    "icon-set"
+  ],
+  "homepage": "https://kokybiskasvetaine.lt/en/services/ecommerce-development/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ello-lithuania/siunta-icons.git"
+  },
+  "author": {
+    "name": "Kokybiška svetainė",
+    "url": "https://kokybiskasvetaine.lt"
+  },
+  "license": "MIT",
+  "files": [
+    "icons",
+    "icons.json"
+  ]
+}

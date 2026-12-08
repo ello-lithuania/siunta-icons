@@ -1,0 +1,1274 @@
+{
+ "bag": {
+  "category": "shopping",
+  "tags": [
+   "purchase",
+   "shopping"
+  ]
+ },
+ "bag-check": {
+  "category": "shopping",
+  "tags": [
+   "done",
+   "purchase",
+   "shopping",
+   "success"
+  ]
+ },
+ "bag-clock": {
+  "category": "shopping",
+  "tags": [
+   "purchase",
+   "shopping",
+   "time",
+   "waiting"
+  ]
+ },
+ "bag-euro": {
+  "category": "shopping",
+  "tags": [
+   "money",
+   "price",
+   "purchase",
+   "shopping"
+  ]
+ },
+ "bag-heart": {
+  "category": "shopping",
+  "tags": [
+   "favorite",
+   "purchase",
+   "shopping",
+   "wishlist"
+  ]
+ },
+ "bag-minus": {
+  "category": "shopping",
+  "tags": [
+   "purchase",
+   "remove",
+   "shopping"
+  ]
+ },
+ "bag-percent": {
+  "category": "shopping",
+  "tags": [
+   "discount",
+   "purchase",
+   "sale",
+   "shopping"
+  ]
+ },
+ "bag-plus": {
+  "category": "shopping",
+  "tags": [
+   "add",
+   "new",
+   "purchase",
+   "shopping"
+  ]
+ },
+ "bag-x": {
+  "category": "shopping",
+  "tags": [
+   "cancel",
+   "purchase",
+   "remove",
+   "shopping"
+  ]
+ },
+ "bank-transfer": {
+  "category": "payment",
+  "tags": [
+   "bank",
+   "link"
+  ]
+ },
+ "box-open": {
+  "category": "packing",
+  "tags": [
+   "unpack"
+  ]
+ },
+ "boxes": {
+  "category": "packing",
+  "tags": [
+   "inventory",
+   "stack",
+   "stock"
+  ]
+ },
+ "buyer-protection": {
+  "category": "codes",
+  "tags": [
+   "done",
+   "guarantee",
+   "shield",
+   "success"
+  ]
+ },
+ "card": {
+  "category": "payment",
+  "tags": [
+   "credit",
+   "debit",
+   "payment"
+  ]
+ },
+ "card-alert": {
+  "category": "payment",
+  "tags": [
+   "credit",
+   "debit",
+   "payment",
+   "problem",
+   "warning"
+  ]
+ },
+ "card-check": {
+  "category": "payment",
+  "tags": [
+   "credit",
+   "debit",
+   "done",
+   "payment",
+   "success"
+  ]
+ },
+ "card-clock": {
+  "category": "payment",
+  "tags": [
+   "credit",
+   "debit",
+   "payment",
+   "time",
+   "waiting"
+  ]
+ },
+ "card-lock": {
+  "category": "payment",
+  "tags": [
+   "credit",
+   "debit",
+   "payment",
+   "secure"
+  ]
+ },
+ "card-plus": {
+  "category": "payment",
+  "tags": [
+   "add",
+   "credit",
+   "debit",
+   "new",
+   "payment"
+  ]
+ },
+ "card-refresh": {
+  "category": "payment",
+  "tags": [
+   "credit",
+   "debit",
+   "exchange",
+   "payment",
+   "renew"
+  ]
+ },
+ "card-return": {
+  "category": "payment",
+  "tags": [
+   "back",
+   "credit",
+   "debit",
+   "payment",
+   "refund"
+  ]
+ },
+ "card-terminal": {
+  "category": "payment",
+  "tags": [
+   "pay",
+   "pos"
+  ]
+ },
+ "card-x": {
+  "category": "payment",
+  "tags": [
+   "cancel",
+   "credit",
+   "debit",
+   "payment",
+   "remove"
+  ]
+ },
+ "cargo-bike": {
+  "category": "delivery",
+  "tags": [
+   "bicycle",
+   "courier",
+   "eco"
+  ]
+ },
+ "cart": {
+  "category": "shopping",
+  "tags": [
+   "basket",
+   "checkout"
+  ]
+ },
+ "cart-check": {
+  "category": "shopping",
+  "tags": [
+   "basket",
+   "checkout",
+   "done",
+   "success"
+  ]
+ },
+ "cart-heart": {
+  "category": "shopping",
+  "tags": [
+   "basket",
+   "checkout",
+   "favorite",
+   "wishlist"
+  ]
+ },
+ "cart-minus": {
+  "category": "shopping",
+  "tags": [
+   "basket",
+   "checkout",
+   "remove"
+  ]
+ },
+ "cart-percent": {
+  "category": "shopping",
+  "tags": [
+   "basket",
+   "checkout",
+   "discount",
+   "sale"
+  ]
+ },
+ "cart-plus": {
+  "category": "shopping",
+  "tags": [
+   "add",
+   "basket",
+   "checkout",
+   "new"
+  ]
+ },
+ "cart-x": {
+  "category": "shopping",
+  "tags": [
+   "basket",
+   "cancel",
+   "checkout",
+   "remove"
+  ]
+ },
+ "cash-on-delivery": {
+  "category": "payment",
+  "tags": [
+   "cod",
+   "courier",
+   "money"
+  ]
+ },
+ "cold-chain": {
+  "category": "packing",
+  "tags": [
+   "frozen",
+   "snowflake",
+   "temperature"
+  ]
+ },
+ "compare": {
+  "category": "shopping",
+  "tags": [
+   "balance",
+   "scale"
+  ]
+ },
+ "compartment-l": {
+  "category": "delivery",
+  "tags": [
+   "large",
+   "locker",
+   "size"
+  ]
+ },
+ "compartment-m": {
+  "category": "delivery",
+  "tags": [
+   "locker",
+   "medium",
+   "size"
+  ]
+ },
+ "compartment-s": {
+  "category": "delivery",
+  "tags": [
+   "locker",
+   "size",
+   "small"
+  ]
+ },
+ "contactless": {
+  "category": "payment",
+  "tags": [
+   "nfc",
+   "pay",
+   "tap"
+  ]
+ },
+ "coupon": {
+  "category": "payment",
+  "tags": [
+   "ticket",
+   "voucher"
+  ]
+ },
+ "coupon-check": {
+  "category": "payment",
+  "tags": [
+   "done",
+   "success",
+   "voucher"
+  ]
+ },
+ "coupon-euro": {
+  "category": "payment",
+  "tags": [
+   "money",
+   "price",
+   "voucher"
+  ]
+ },
+ "coupon-heart": {
+  "category": "payment",
+  "tags": [
+   "favorite",
+   "voucher",
+   "wishlist"
+  ]
+ },
+ "coupon-percent": {
+  "category": "payment",
+  "tags": [
+   "discount",
+   "sale",
+   "voucher"
+  ]
+ },
+ "courier": {
+  "category": "delivery",
+  "tags": [
+   "delivery",
+   "person"
+  ]
+ },
+ "delivery-24h": {
+  "category": "codes",
+  "tags": [
+   "clock",
+   "day",
+   "next"
+  ]
+ },
+ "delivery-date": {
+  "category": "codes",
+  "tags": [
+   "calendar",
+   "schedule"
+  ]
+ },
+ "delivery-home": {
+  "category": "delivery",
+  "tags": [
+   "door",
+   "house"
+  ]
+ },
+ "delivery-office": {
+  "category": "delivery",
+  "tags": [
+   "building",
+   "company"
+  ]
+ },
+ "dimensions": {
+  "category": "packing",
+  "tags": [
+   "height",
+   "measure",
+   "size",
+   "width"
+  ]
+ },
+ "easy-returns": {
+  "category": "codes",
+  "tags": [
+   "back",
+   "guarantee",
+   "refund",
+   "shield"
+  ]
+ },
+ "eco-packaging": {
+  "category": "packing",
+  "tags": [
+   "green",
+   "leaf",
+   "sustainable"
+  ]
+ },
+ "filters": {
+  "category": "shopping",
+  "tags": [
+   "settings",
+   "sort"
+  ]
+ },
+ "fragile": {
+  "category": "packing",
+  "tags": [
+   "care",
+   "glass"
+  ]
+ },
+ "gift-card": {
+  "category": "payment",
+  "tags": [
+   "present",
+   "voucher"
+  ]
+ },
+ "gift-wrap": {
+  "category": "packing",
+  "tags": [
+   "present"
+  ]
+ },
+ "installments": {
+  "category": "payment",
+  "tags": [
+   "later",
+   "pay",
+   "split"
+  ]
+ },
+ "keep-dry": {
+  "category": "packing",
+  "tags": [
+   "rain",
+   "umbrella"
+  ]
+ },
+ "loyalty": {
+  "category": "payment",
+  "tags": [
+   "medal",
+   "points",
+   "reward"
+  ]
+ },
+ "mobile-check": {
+  "category": "shopping",
+  "tags": [
+   "done",
+   "phone",
+   "success"
+  ]
+ },
+ "mobile-down": {
+  "category": "shopping",
+  "tags": [
+   "download",
+   "phone",
+   "receive"
+  ]
+ },
+ "mobile-euro": {
+  "category": "shopping",
+  "tags": [
+   "money",
+   "phone",
+   "price"
+  ]
+ },
+ "mobile-heart": {
+  "category": "shopping",
+  "tags": [
+   "favorite",
+   "phone",
+   "wishlist"
+  ]
+ },
+ "mobile-lock": {
+  "category": "shopping",
+  "tags": [
+   "phone",
+   "secure"
+  ]
+ },
+ "mobile-store": {
+  "category": "shopping",
+  "tags": [
+   "app",
+   "phone",
+   "shop"
+  ]
+ },
+ "mobile-x": {
+  "category": "shopping",
+  "tags": [
+   "cancel",
+   "phone",
+   "remove"
+  ]
+ },
+ "money-back": {
+  "category": "codes",
+  "tags": [
+   "guarantee",
+   "money",
+   "price",
+   "shield"
+  ]
+ },
+ "online-store": {
+  "category": "shopping",
+  "tags": [
+   "computer",
+   "ecommerce",
+   "webshop"
+  ]
+ },
+ "order-check": {
+  "category": "codes",
+  "tags": [
+   "clipboard",
+   "done"
+  ]
+ },
+ "order-list": {
+  "category": "codes",
+  "tags": [
+   "clipboard",
+   "orders"
+  ]
+ },
+ "package": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "order",
+   "parcel"
+  ]
+ },
+ "package-alert": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "order",
+   "parcel",
+   "problem",
+   "warning"
+  ]
+ },
+ "package-check": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "done",
+   "order",
+   "parcel",
+   "success"
+  ]
+ },
+ "package-clock": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "order",
+   "parcel",
+   "time",
+   "waiting"
+  ]
+ },
+ "package-euro": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "money",
+   "order",
+   "parcel",
+   "price"
+  ]
+ },
+ "package-heart": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "favorite",
+   "order",
+   "parcel",
+   "wishlist"
+  ]
+ },
+ "package-lock": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "order",
+   "parcel",
+   "secure"
+  ]
+ },
+ "package-minus": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "order",
+   "parcel",
+   "remove"
+  ]
+ },
+ "package-pin": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "location",
+   "order",
+   "parcel"
+  ]
+ },
+ "package-plus": {
+  "category": "delivery",
+  "tags": [
+   "add",
+   "box",
+   "new",
+   "order",
+   "parcel"
+  ]
+ },
+ "package-refresh": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "exchange",
+   "order",
+   "parcel",
+   "renew"
+  ]
+ },
+ "package-return": {
+  "category": "delivery",
+  "tags": [
+   "back",
+   "box",
+   "order",
+   "parcel",
+   "refund"
+  ]
+ },
+ "package-search": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "find",
+   "order",
+   "parcel",
+   "track"
+  ]
+ },
+ "package-send": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "order",
+   "out",
+   "parcel",
+   "ship"
+  ]
+ },
+ "package-x": {
+  "category": "delivery",
+  "tags": [
+   "box",
+   "cancel",
+   "order",
+   "parcel",
+   "remove"
+  ]
+ },
+ "packing-tape": {
+  "category": "packing",
+  "tags": [
+   "roll",
+   "seal",
+   "wrap"
+  ]
+ },
+ "pallet": {
+  "category": "packing",
+  "tags": [
+   "freight",
+   "warehouse"
+  ]
+ },
+ "parcel-locker": {
+  "category": "delivery",
+  "tags": [
+   "pickup",
+   "self-service",
+   "terminal"
+  ]
+ },
+ "parcel-locker-alert": {
+  "category": "delivery",
+  "tags": [
+   "pickup",
+   "problem",
+   "self-service",
+   "terminal",
+   "warning"
+  ]
+ },
+ "parcel-locker-check": {
+  "category": "delivery",
+  "tags": [
+   "done",
+   "pickup",
+   "self-service",
+   "success",
+   "terminal"
+  ]
+ },
+ "parcel-locker-clock": {
+  "category": "delivery",
+  "tags": [
+   "pickup",
+   "self-service",
+   "terminal",
+   "time",
+   "waiting"
+  ]
+ },
+ "parcel-locker-down": {
+  "category": "delivery",
+  "tags": [
+   "download",
+   "pickup",
+   "receive",
+   "self-service",
+   "terminal"
+  ]
+ },
+ "parcel-locker-euro": {
+  "category": "delivery",
+  "tags": [
+   "money",
+   "pickup",
+   "price",
+   "self-service",
+   "terminal"
+  ]
+ },
+ "parcel-locker-lock": {
+  "category": "delivery",
+  "tags": [
+   "pickup",
+   "secure",
+   "self-service",
+   "terminal"
+  ]
+ },
+ "parcel-locker-open": {
+  "category": "delivery",
+  "tags": [
+   "compartment",
+   "door",
+   "pickup"
+  ]
+ },
+ "parcel-locker-pin": {
+  "category": "delivery",
+  "tags": [
+   "location",
+   "pickup",
+   "self-service",
+   "terminal"
+  ]
+ },
+ "parcel-locker-search": {
+  "category": "delivery",
+  "tags": [
+   "find",
+   "pickup",
+   "self-service",
+   "terminal",
+   "track"
+  ]
+ },
+ "parcel-locker-up": {
+  "category": "delivery",
+  "tags": [
+   "drop-off",
+   "pickup",
+   "self-service",
+   "terminal",
+   "upload"
+  ]
+ },
+ "parcel-locker-x": {
+  "category": "delivery",
+  "tags": [
+   "cancel",
+   "pickup",
+   "remove",
+   "self-service",
+   "terminal"
+  ]
+ },
+ "pickup-check": {
+  "category": "delivery",
+  "tags": [
+   "done",
+   "location",
+   "success"
+  ]
+ },
+ "pickup-clock": {
+  "category": "delivery",
+  "tags": [
+   "location",
+   "time",
+   "waiting"
+  ]
+ },
+ "pickup-code": {
+  "category": "codes",
+  "tags": [
+   "locker",
+   "password",
+   "pin"
+  ]
+ },
+ "pickup-code-mobile": {
+  "category": "codes",
+  "tags": [
+   "phone",
+   "pin",
+   "sms"
+  ]
+ },
+ "pickup-heart": {
+  "category": "delivery",
+  "tags": [
+   "favorite",
+   "location",
+   "wishlist"
+  ]
+ },
+ "pickup-plus": {
+  "category": "delivery",
+  "tags": [
+   "add",
+   "location",
+   "new"
+  ]
+ },
+ "pickup-point": {
+  "category": "delivery",
+  "tags": [
+   "location",
+   "parcel"
+  ]
+ },
+ "pickup-store": {
+  "category": "delivery",
+  "tags": [
+   "click",
+   "collect",
+   "shop"
+  ]
+ },
+ "pickup-x": {
+  "category": "delivery",
+  "tags": [
+   "cancel",
+   "location",
+   "remove"
+  ]
+ },
+ "plane-delivery": {
+  "category": "delivery",
+  "tags": [
+   "air",
+   "international",
+   "send"
+  ]
+ },
+ "price-tag": {
+  "category": "payment",
+  "tags": [
+   "label",
+   "sale"
+  ]
+ },
+ "price-tag-check": {
+  "category": "payment",
+  "tags": [
+   "done",
+   "label",
+   "success"
+  ]
+ },
+ "price-tag-euro": {
+  "category": "payment",
+  "tags": [
+   "label",
+   "money",
+   "price"
+  ]
+ },
+ "price-tag-percent": {
+  "category": "payment",
+  "tags": [
+   "discount",
+   "label",
+   "sale"
+  ]
+ },
+ "price-tag-plus": {
+  "category": "payment",
+  "tags": [
+   "add",
+   "label",
+   "new"
+  ]
+ },
+ "printer-label": {
+  "category": "packing",
+  "tags": [
+   "print"
+  ]
+ },
+ "proof-of-delivery": {
+  "category": "delivery",
+  "tags": [
+   "document",
+   "signature"
+  ]
+ },
+ "receipt": {
+  "category": "payment",
+  "tags": [
+   "bill",
+   "invoice"
+  ]
+ },
+ "receipt-check": {
+  "category": "payment",
+  "tags": [
+   "done",
+   "invoice",
+   "success"
+  ]
+ },
+ "receipt-euro": {
+  "category": "payment",
+  "tags": [
+   "invoice",
+   "money",
+   "price"
+  ]
+ },
+ "receipt-percent": {
+  "category": "payment",
+  "tags": [
+   "discount",
+   "invoice",
+   "sale"
+  ]
+ },
+ "receipt-return": {
+  "category": "payment",
+  "tags": [
+   "back",
+   "invoice",
+   "refund"
+  ]
+ },
+ "receipt-x": {
+  "category": "payment",
+  "tags": [
+   "cancel",
+   "invoice",
+   "remove"
+  ]
+ },
+ "restock": {
+  "category": "shopping",
+  "tags": [
+   "back",
+   "bell",
+   "in",
+   "notify",
+   "stock"
+  ]
+ },
+ "return-label": {
+  "category": "delivery",
+  "tags": [
+   "returns",
+   "sticker"
+  ]
+ },
+ "return-policy": {
+  "category": "codes",
+  "tags": [
+   "document",
+   "refund"
+  ]
+ },
+ "review": {
+  "category": "shopping",
+  "tags": [
+   "feedback",
+   "rating",
+   "star"
+  ]
+ },
+ "scan-barcode": {
+  "category": "codes",
+  "tags": [
+   "reader"
+  ]
+ },
+ "scan-package": {
+  "category": "codes",
+  "tags": [
+   "parcel",
+   "reader"
+  ]
+ },
+ "scan-qr": {
+  "category": "codes",
+  "tags": [
+   "camera",
+   "code"
+  ]
+ },
+ "secure-checkout": {
+  "category": "codes",
+  "tags": [
+   "guarantee",
+   "secure",
+   "shield"
+  ]
+ },
+ "ship-delivery": {
+  "category": "delivery",
+  "tags": [
+   "cargo",
+   "freight",
+   "sea"
+  ]
+ },
+ "shipping-label": {
+  "category": "delivery",
+  "tags": [
+   "address",
+   "barcode",
+   "sticker"
+  ]
+ },
+ "size-guide": {
+  "category": "shopping",
+  "tags": [
+   "fit",
+   "measure",
+   "ruler"
+  ]
+ },
+ "split-payment": {
+  "category": "payment",
+  "tags": [
+   "installments",
+   "parts"
+  ]
+ },
+ "store": {
+  "category": "shopping",
+  "tags": [
+   "shop",
+   "storefront"
+  ]
+ },
+ "support": {
+  "category": "codes",
+  "tags": [
+   "headset",
+   "help"
+  ]
+ },
+ "this-side-up": {
+  "category": "packing",
+  "tags": [
+   "arrows",
+   "orientation"
+  ]
+ },
+ "tracking": {
+  "category": "delivery",
+  "tags": [
+   "route",
+   "status",
+   "track"
+  ]
+ },
+ "tracking-steps": {
+  "category": "delivery",
+  "tags": [
+   "progress",
+   "status",
+   "timeline"
+  ]
+ },
+ "truck": {
+  "category": "delivery",
+  "tags": [
+   "courier",
+   "shipping",
+   "van"
+  ]
+ },
+ "truck-alert": {
+  "category": "delivery",
+  "tags": [
+   "courier",
+   "problem",
+   "shipping",
+   "van",
+   "warning"
+  ]
+ },
+ "truck-check": {
+  "category": "delivery",
+  "tags": [
+   "courier",
+   "done",
+   "shipping",
+   "success",
+   "van"
+  ]
+ },
+ "truck-clock": {
+  "category": "delivery",
+  "tags": [
+   "courier",
+   "shipping",
+   "time",
+   "van",
+   "waiting"
+  ]
+ },
+ "truck-fast": {
+  "category": "delivery",
+  "tags": [
+   "express",
+   "speed"
+  ]
+ },
+ "truck-heart": {
+  "category": "delivery",
+  "tags": [
+   "courier",
+   "favorite",
+   "shipping",
+   "van",
+   "wishlist"
+  ]
+ },
+ "truck-lock": {
+  "category": "delivery",
+  "tags": [
+   "courier",
+   "secure",
+   "shipping",
+   "van"
+  ]
+ },
+ "truck-percent": {
+  "category": "delivery",
+  "tags": [
+   "courier",
+   "discount",
+   "sale",
+   "shipping",
+   "van"
+  ]
+ },
+ "truck-plus": {
+  "category": "delivery",
+  "tags": [
+   "add",
+   "courier",
+   "new",
+   "shipping",
+   "van"
+  ]
+ },
+ "truck-return": {
+  "category": "delivery",
+  "tags": [
+   "refund",
+   "returns"
+  ]
+ },
+ "truck-x": {
+  "category": "delivery",
+  "tags": [
+   "cancel",
+   "courier",
+   "remove",
+   "shipping",
+   "van"
+  ]
+ },
+ "wallet": {
+  "category": "payment",
+  "tags": [
+   "money",
+   "pay"
+  ]
+ },
+ "warehouse": {
+  "category": "packing",
+  "tags": [
+   "stock",
+   "storage"
+  ]
+ },
+ "weight": {
+  "category": "packing",
+  "tags": [
+   "kg",
+   "mass",
+   "scale"
+  ]
+ },
+ "wishlist": {
+  "category": "shopping",
+  "tags": [
+   "favorite",
+   "heart"
+  ]
+ }
+}
